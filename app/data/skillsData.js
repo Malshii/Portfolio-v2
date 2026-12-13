@@ -2,6 +2,14 @@ export const skills = [
   {
     title: "ReactJS",
     icon: "https://cdn-icons-png.flaticon.com/512/875/875209.png",
+  },  
+  {
+    title: "Redux Toolkit",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg",
+  },
+  {
+    title: "Redux-Saga",
+    icon: "https://cdn.simpleicons.org/reduxsaga/999999",
   },
   {
     title: "Next.js",
@@ -30,6 +38,10 @@ export const skills = [
   {
     title: "Nodejs",
     icon: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Node.js_logo.svg/1280px-Node.js_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+  },  
+  {
+    title: "Express",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg",
   },
   {
     title: "Python",
@@ -42,6 +54,11 @@ export const skills = [
   {
     title: "JavaScript",
     icon: "https://cdn-icons-png.flaticon.com/512/5968/5968292.png",
+  },  
+  // Languages & frameworks
+  {
+    title: "TypeScript",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg",
   },
   {
     title: "MySQL",
@@ -89,7 +106,7 @@ export const skills = [
   },
   {
     title: "Spring Boot",
-    icon: "https://pnghdpro.com/wp-content/themes/pnghdpro/download/social-media-and-brands/spring-boot-logo-icon-hd.png",
+    icon: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Spring_Boot.svg/3840px-Spring_Boot.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
   },
   {
     title: "Streamlit",
@@ -103,19 +120,114 @@ export const skills = [
     title: "Unity",
     icon: "https://assets.streamlinehq.com/image/private/w_300,h_300,ar_1/f_auto/v1/icons/brands/unity-3pd9m9p8w1sm9x4gne7nqj.png/unity-qbnpgvdrvim8s7g12gq5q3.png?_a=DATAiZAAZAA0",
   },
+  {
+    title: "SQL",
+    icon: "https://img.icons8.com/fluency/96/sql.png",
+  },
+  // AI & LLM
+  {
+    title: "Gemini API",
+    icon: "https://cdn.simpleicons.org/googlegemini/8E75B2",
+  },
+  {
+    title: "Prompt Design",
+    icon: "https://img.icons8.com/fluency/96/chat-message.png",
+  },
+  {
+    title: "pypdf",
+    icon: "https://cdn.simpleicons.org/pypi/3775A9",
+  },
+  {
+    title: "Claude",
+    icon: "https://cdn.simpleicons.org/claude/D97757",
+  },
+  {
+    title: "GitHub Copilot",
+    icon: "https://cdn.simpleicons.org/githubcopilot/FFFFFF",
+  },
+  // Cloud & DevOps
+  {
+    title: "Microsoft Azure",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg",
+  },
+  {
+    title: "GitHub Actions CI/CD",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg",
+  },
+  // Security & integrations
+  {
+    title: "REST APIs",
+    icon: "https://img.icons8.com/fluency/96/api.png",
+  },
+  {
+    title: "JWT",
+    icon: "https://cdn.simpleicons.org/jsonwebtokens/D63AFF",
+  },
+  {
+    title: "OAuth 2.0 / OIDC",
+    icon: "https://cdn.simpleicons.org/openid/F78C40",
+  },
+  {
+    title: "Microsoft Entra ID SSO",
+    icon: "https://img.icons8.com/fluency/96/microsoft.png",
+  },
+  {
+    title: "RBAC",
+    icon: "https://img.icons8.com/fluency/96/user-shield.png",
+  },
+  {
+    title: "Stripe",
+    icon: "https://cdn.simpleicons.org/stripe/635BFF",
+  },
+  {
+    title: "Xero",
+    icon: "https://cdn.simpleicons.org/xero/13B5EA",
+  },
+  // Testing & tools
+  {
+    title: "Jest",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg",
+  },
+  {
+    title: "React Testing Library",
+    icon: "https://cdn.simpleicons.org/testinglibrary/E33332",
+  },
+  {
+    title: "Jira",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg",
+  },
+  {
+    title: "Trello",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-plain.svg",
+  },
+  {
+    title: "Agile/Scrum",
+    icon: "https://cdn.simpleicons.org/scrumalliance/009FDA",
+  },
 ];
 
 export const skillsByCategory = {
   "Programming Languages": skills.filter((skill) =>
-    ["Java", "Python", "C", "JavaScript", "PHP"].includes(skill.title),
+    ["JavaScript", "TypeScript", "Java", "Python", "C", "PHP"].includes(
+      skill.title,
+    ),
   ),
-  "Machine Learning & AI": skills.filter((skill) =>
-    ["Streamlit"].includes(skill.title),
+  "AI & LLM": skills.filter((skill) =>
+    [
+      "Gemini API",
+      "Prompt Design",
+      "pypdf",
+      "Claude",
+      "GitHub Copilot",
+      "Streamlit",
+    ].includes(skill.title),
   ),
   "Frontend Development": skills.filter((skill) =>
     [
       "ReactJS",
       "Next.js",
+      "Redux Toolkit",
+      "Redux-Saga",
       "Flutter",
       "WordPress",
       "HTML",
@@ -123,18 +235,36 @@ export const skillsByCategory = {
       "Tailwind CSS",
       "Bootstrap",
       "Material UI",
-      "WebFlow",
-      "FlutterFlow",
     ].includes(skill.title),
   ),
   "Backend Development": skills.filter((skill) =>
-    ["Nodejs", "Spring Boot", "Flask"].includes(skill.title),
+    ["Nodejs", "Express", "Flask", "Spring Boot", "REST APIs"].includes(
+      skill.title,
+    ),
   ),
-  "Database & Cloud": skills.filter((skill) =>
-    ["MySQL", "MongoDB", "Supabase"].includes(skill.title),
+  Databases: skills.filter((skill) =>
+    ["SQL", "MySQL", "MongoDB", "Supabase"].includes(skill.title),
   ),
-  "Other Skills": skills.filter((skill) =>
-    ["Git", "Selenium", "Unity", "Figma", "Postman"].includes(skill.title),
+  "Cloud & DevOps": skills.filter((skill) =>
+    ["Microsoft Azure", "GitHub Actions CI/CD", "Git"].includes(skill.title),
+  ),
+  "Security & Integrations": skills.filter((skill) =>
+    [
+      "JWT",
+      "OAuth 2.0 / OIDC",
+      "Microsoft Entra ID SSO",
+      "RBAC",
+      "Stripe",
+      "Xero",
+    ].includes(skill.title),
+  ),
+  Testing: skills.filter((skill) =>
+    ["Jest", "React Testing Library", "Postman", "Selenium"].includes(
+      skill.title,
+    ),
+  ),
+  "Tools & Collaboration": skills.filter((skill) =>
+    ["Jira", "Trello", "Agile/Scrum", "Figma", "Unity"].includes(skill.title),
   ),
 };
 
