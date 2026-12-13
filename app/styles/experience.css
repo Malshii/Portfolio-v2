@@ -218,6 +218,16 @@
   color: var(--electric-cyan);
 }
 
+.exp-card-list {
+  margin: 0;
+  padding-left: 1.2rem;
+  list-style: disc;
+}
+
+.exp-card-list li + li {
+  margin-top: 0.35rem;
+}
+
 .exp-card-details {
   position: relative;
   z-index: 1;

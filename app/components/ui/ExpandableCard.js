@@ -35,7 +35,15 @@ export default function ExpandableCard({ year, title, place, details, type }) {
       </div>
       {expanded && (
         <div className="exp-card-details" id={detailsId}>
-          {details}
+          {Array.isArray(details) ? (
+            <ul className="exp-card-list">
+              {details.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          ) : (
+            details
+          )}
         </div>
       )}
     </article>
