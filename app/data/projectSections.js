@@ -49,6 +49,7 @@ export const projectSections = [
     projects: [
       {
         id: "breast-cancer-classification",
+        image: "/projects/breast-cancer-classification.jpg",
         title:
           "Breast Cancer Classification with Localization and Subtype Identification (Final Year Project) (Group) | Apr 2023 - Aug 2024",
         details: [
@@ -76,6 +77,7 @@ export const projectSections = [
     projects: [
       {
         id: "tender-automation",
+        image: "/projects/tender-automation.jpg",
         title: "Tender Automation System | Jan 2026 - Present",
         org: "GDC Consultants Ltd.",
         details: [
@@ -91,6 +93,7 @@ export const projectSections = [
         id: "waikato-coats",
         title: "Waikato Coats – Business Website | Oct 2026",
         org: "GDC Consultants Ltd.",
+        image: "/projects/waikato-coats.jpg",
         liveLabel: "waikatocoats.co.nz",
         liveUrl: "https://waikatocoats.co.nz",
         details: [
@@ -104,6 +107,7 @@ export const projectSections = [
         id: "peak-pro",
         title: "Peak Pro – Business Website | Oct 2025",
         org: "GDC Consultants Ltd.",
+        image: "/projects/peak-pro.jpg",
         liveLabel: "peakpro.co.nz",
         liveUrl: "https://peakpro.co.nz",
         details: [
@@ -114,6 +118,7 @@ export const projectSections = [
       },
       {
         id: "gdc-properties",
+        image: "/projects/gdc-properties.jpg",
         title: "GDC Properties Platform | Feb 2026 - Present",
         org: "GDC Consultants Ltd.",
         details: [
@@ -129,6 +134,7 @@ export const projectSections = [
       },
       {
         id: "projex-system",
+        image: "/projects/projex-system.jpg",
         title: "Projex System | 2025",
         org: "GDC Consultants Ltd.",
         details: [

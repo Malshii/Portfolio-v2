@@ -10,13 +10,31 @@ export default function ProjectCard({
   projectIcons,
   toolCount,
   compact = false,
+  stacked = false,
 }) {
   const visiblePoints = compact ? points.slice(0, 3) : points;
 
   const card = (
-    <article id={!compact ? project.id : undefined} className="project-card">
+    <article
+      id={!compact ? project.id : undefined}
+      className={`project-card${stacked ? " project-card--stacked" : ""}`}
+    >
       <div className="project-accent-line" aria-hidden="true" />
 
+      {/* Feature image: only rendered when the project has one. */}
+      {project.image && (
+        <div className="project-cover">
+          <img
+            src={project.image}
+            alt={`${project.title} preview`}
+            className="project-cover-img"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+      )}
+
+      <div className="project-card-body">
       <div className="project-card-head">
         <div className="project-card-top-meta">
           <span className="project-chip">{surfaceLabel}</span>
@@ -79,6 +97,7 @@ export default function ProjectCard({
         {!compact && techLine && (
           <p className="project-tech-line">{techLine}</p>
         )}
+      </div>
       </div>
     </article>
   );

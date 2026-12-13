@@ -54,6 +54,7 @@ export default function ProjectsSection({ showAll = false }) {
     "tender-automation",
     "gdc-properties",
     "projex-system",
+    "waikato-coats",
   ];
 
   const getAllProjects = () =>
@@ -103,6 +104,8 @@ export default function ProjectsSection({ showAll = false }) {
               ? "projects-grid-featured"
               : "projects-grid-two";
 
+          const Wrapper = showAll ? "div" : "ol";
+
           return (
             <div
               key={`${section.heading || "group"}-${section.subHeading || "main"}-${index}`}
@@ -115,7 +118,7 @@ export default function ProjectsSection({ showAll = false }) {
                 <p className="project-group-subtitle">{section.subHeading}</p>
               )}
 
-              <div className={gridClass}>
+              <Wrapper className={showAll ? gridClass : "project-stack"}>
                 {section.projects.map((project, projectIndex) => {
                   const { techLine, points } = splitProjectDetails(project);
                   const projectIcons = getProjectIcons(project);
@@ -124,7 +127,7 @@ export default function ProjectsSection({ showAll = false }) {
                   const surfaceLabel =
                     section.subHeading || section.heading || "Featured";
 
-                  return (
+                  const projectCard = (
                     <ProjectCard
                       key={project.id}
                       project={project}
@@ -135,10 +138,24 @@ export default function ProjectsSection({ showAll = false }) {
                       projectIcons={projectIcons}
                       toolCount={toolCount}
                       compact={!showAll}
+                      stacked={!showAll}
                     />
                   );
+
+                  // Home page: each card pins and the next one slides over it.
+                  return showAll ? (
+                    projectCard
+                  ) : (
+                    <li
+                      key={project.id}
+                      className="project-stack-item"
+                      style={{ "--stack-index": projectIndex }}
+                    >
+                      {projectCard}
+                    </li>
+                  );
                 })}
-              </div>
+              </Wrapper>
             </div>
           );
         })}
