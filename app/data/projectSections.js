@@ -29,6 +29,18 @@ export const techIconMap = {
   "vs code": "https://cdn.worldvectorlogo.com/logos/visual-studio-code-1.svg",
   material: "https://cdn.worldvectorlogo.com/logos/material-ui-1.svg",
   firebase: "https://img.icons8.com/color/48/000000/firebase.png",
+  nextjs: "https://www.svgrepo.com/show/354113/nextjs-icon.svg",
+  react: "https://cdn-icons-png.flaticon.com/512/875/875209.png",
+  "redux toolkit":
+    "https://cdn.iconscout.com/icon/free/png-256/free-redux-logo-icon-svg-download-png-3030243.png",
+  typescript: "https://img.icons8.com/color/48/000000/typescript.png",
+  netlify: "https://img.icons8.com/color/48/000000/netlify.png",
+  wordpress: "https://cdn-icons-png.flaticon.com/512/174/174881.png",
+  jquery: "https://img.icons8.com/color/48/000000/jquery.png",
+  javascript: "https://cdn-icons-png.flaticon.com/512/5968/5968292.png",
+  html5: "https://cdn-icons-png.flaticon.com/512/1051/1051277.png",
+  css3: "https://cdn-icons-png.flaticon.com/512/5815/5815166.png",
+  elementor: "https://img.icons8.com/color/48/000000/elementor.png",
 };
 
 export const projectSections = [
@@ -38,9 +50,9 @@ export const projectSections = [
       {
         id: "breast-cancer-classification",
         title:
-          "Breast Cancer Classification with Localization and Subtype Identification (Final Year Project) (Group)",
+          "Breast Cancer Classification with Localization and Subtype Identification (Final Year Project) (Group) | Apr 2023 - Aug 2024",
         details: [
-          "Technologies: Python, Tensorflow, Streamlit, Flask, ReactJS, MaterialUI, GIT, AWS, Colab, VS code",
+          "Technologies: Python, Tensorflow, Scikit-learn, Streamlit, Flask, ReactJS, MaterialUI, GIT, AWS, Colab, VS code",
           "To achieve accurate and unified breast cancer classification across various imaging modalities [Ultrasound, Mammogram, MRI, Histopathalogy].",
         ],
         nested: {
@@ -49,6 +61,8 @@ export const projectSections = [
             "Contribute to ultrasound image modality.",
             "Successfully combined five breast ultrasound datasets to overcome limitations of small dataset sizes.",
             "Employed various CNN architectures, transfer learning techniques, and ensemble models for robust model development.",
+            "Achieved 96.5% classification accuracy and 91.14% subtype identification accuracy on ultrasound data; the overall system reached 97.45% classification and 94.58% subtype accuracy.",
+            "Selected for presentation at the Undergraduate Research Showcase, UoM Research Week 2024.",
             "Developed a comprehensive web-based diagnosis tool capable of classification, localization, and diagnosis identification in breast cancer imaging.",
             "Innovated a novel approach in subtype identification and localization for breast cancer.",
           ],
@@ -62,32 +76,55 @@ export const projectSections = [
     projects: [
       {
         id: "tender-automation",
-        title: "Tender Automation System | 2026",
+        title: "Tender Automation System | Jan 2026 - Present",
         org: "GDC Consultants Ltd.",
         details: [
-          "Designed and developed a web-based system to automate tender document preparation and submission",
-          "Implemented role-based functionality for Proposal Creators and Administrators",
-          "Built features for tender creation, editing, tracking, and document generation (Word/PDF)",
-          "Developed smart filtering system for project and staff selection, improving efficiency",
-          "Automated proposal generation using templates and centralized company data",
-          "Integrated dynamic forms adapting to tender types (EOI, RFQ, RFP)",
-          "Utilized Redux for stable state management and efficient data flow",
-          "Technologies: ReactJS, Redux, Python, MySQL, Git, Microsoft Azure",
+          "Built a web system that automates tender preparation, with role-based access and automated document generation, cutting preparation time by 90%",
+          "Built an AI tender summary feature (Gemini API, pypdf) that extracts five key fields from uploaded PDFs, with provider-agnostic LLM configuration and \"please verify\" checks on the results",
+          "Implemented dual authentication: JWT plus Microsoft Entra ID SSO (MSAL), with JWKS token verification and automatic user provisioning",
+          "Added file validation, clear error handling, privacy-safe logging, and secure document storage in Azure Blob Storage",
+          "Built dynamic search and filtering and Redux state management, and set up GitHub Actions CI/CD to Azure",
+          "Technologies: React, Redux Toolkit, Python (Flask), Gemini API, pypdf, MySQL, Microsoft Azure (Blob Storage, Entra ID)",
+        ],
+      },
+      {
+        id: "waikato-coats",
+        title: "Waikato Coats – Business Website | Oct 2026",
+        org: "GDC Consultants Ltd.",
+        liveLabel: "waikatocoats.co.nz",
+        liveUrl: "https://waikatocoats.co.nz",
+        details: [
+          "Built a custom client website in Next.js (App Router) and TypeScript, using SSR/SSG for fast loads and SEO",
+          "Deployed on Netlify",
+          "Enforced ESLint/Prettier standards and documented setup and structure in a README",
+          "Technologies: Next.js, TypeScript, React, Netlify",
+        ],
+      },
+      {
+        id: "peak-pro",
+        title: "Peak Pro – Business Website | Oct 2025",
+        org: "GDC Consultants Ltd.",
+        liveLabel: "peakpro.co.nz",
+        liveUrl: "https://peakpro.co.nz",
+        details: [
+          "Developed and deployed a production-ready client-facing website for Peak Pro, a project management firm based in Waikato, New Zealand",
+          "Built responsive service, about, and project showcase pages, including a dynamic project gallery and contact form integration",
+          "Technologies: WordPress, Elementor, Hostinger (deployment), PHP, HTML5, CSS3, JavaScript, jQuery",
         ],
       },
       {
         id: "gdc-properties",
-        title: "GDC Properties Platform | 2026",
+        title: "GDC Properties Platform | Feb 2026 - Present",
         org: "GDC Consultants Ltd.",
         details: [
           "Developed a full-stack property management system supporting tenants, landlords, and administrators",
           "Implemented authentication, role-based dashboards, and property listing management",
           "Built property search, booking system, and rental application workflows",
-          "Designed rent payment system with payment gateway integration and payout management",
-          "Developed rental appraisal workflow with admin assessment and PDF report generation",
-          "Integrated financial tracking and reporting features",
-          "Implemented Redux for centralized state management across complex user modules",
-          "Technologies: ReactJS, Redux, Node.js, MySQL, Payment Gateway Integration, Git, Microsoft Azure",
+          "Integrated Stripe and Xero for payment processing, rental appraisal workflows (with admin assessment and PDF reports), and financial reporting",
+          "Applied Redux and Redux-Saga for centralized state management across complex user modules",
+          "Set up CI/CD pipelines with GitHub Actions for automated deployment to Azure",
+          "Implemented unit and integration tests (Jest, React Testing Library) for critical modules, including authentication, payments, and state management",
+          "Technologies: ReactJS, Redux, Redux-Saga, Node.js, Express, MySQL (Sequelize), Stripe, Xero API, Jest, React Testing Library, Microsoft Azure (Blob Storage, Static Web Apps, App Service), GitHub Actions, Git",
         ],
       },
       {
@@ -146,12 +183,12 @@ export const projectSections = [
     subHeading: "Additional Projects",
     projects: [
       {
-        title: "PawprintID | 2023",
+        title: "PawprintID | Dec 2022 - Jun 2023",
         details: [
           "Created a platform to easily store and share pets' medical history whenever needed.",
           "Contributed to the development of websites including the home page, CMS admin panels for resources and contact us pages.",
           "Developed both web and mobile applications including surgery and treatment screens and the view data condition screen.",
-          "Technologies: ReactJS, Bootstrap, Flutter, MySQL, NodeJS, AWS",
+          "Technologies: ReactJS, Bootstrap, Flutter, MySQL, Node.js, Express, Git, AWS",
         ],
       },
       {

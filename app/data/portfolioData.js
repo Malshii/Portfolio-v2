@@ -35,19 +35,29 @@ export const timeline = [
   {
     year: "Sep 2024 - Present",
     title: "Software Engineer",
-    place: "GDC Consultants Ltd.",
-    details:
-      "Developing full-stack applications with ReactJS, Next.js, Redux, Node.js, MySQL, and Azure.",
+    place: "GDC Consultants Ltd., New Zealand (remote)",
+    details: [
+      "Built 3 full-stack applications (React, Next.js, Node.js, Python, MySQL), deployed to Azure via GitHub Actions CI/CD.",
+      "Led a tender automation system that cut preparation time by 90% (8 hrs → 1 hr).",
+      "Built an AI tender summary feature (Gemini API) that extracts key details from tender PDFs to speed up review.",
+      "Integrated Stripe, Xero and Microsoft Entra ID SSO, with role-based access control.",
+      "Improved performance and SEO to Lighthouse scores of 99/100.",
+      "Built reusable UI components and collaborated in Agile teams on features, code reviews and debugging.",
+    ],
   },
   {
     year: "Dec 2022 - Jun 2023",
     title: "Software Engineering Intern",
-    place: "HasthiyaIT (Pvt) Ltd.",
-    details:
-      "Built web and mobile applications using ReactJS, Flutter, Node.js, and MySQL in Agile teams.",
+    place: "HasthiyaIT (Pvt) Ltd., Sri Lanka",
+    details: [
+      "Developed end-to-end frontend and backend features for web and mobile applications, contributing to the PawprintID platform.",
+      "Gathered client requirements, prepared functional specifications, and demonstrated features to stakeholders.",
+      "Contributed to feature development for three production mobile applications.",
+      "Worked with ReactJS, Flutter, Node.js, and MySQL in Agile teams, using Git for version control and participating in debugging and code reviews.",
+    ],
   },
   {
-    year: "Jun 2023 - Jun 2024",
+    year: "Apr 2023 - Aug 2024",
     title: "AI Research Project",
     place: "University of Moratuwa",
     details:
